@@ -1,0 +1,19 @@
+{
+  "name": "product-catalog-basic",
+  "version": "1.0.0",
+  "description": "Практические занятия №1 (CSS-препроцессоры) и №2 (Node.js + Express)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "build-css": "sass scss/style.scss public/css/style.css",
+    "watch-css": "sass --watch scss/style.scss:public/css/style.css"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "sass": "^1.69.5"
+  }
+}
